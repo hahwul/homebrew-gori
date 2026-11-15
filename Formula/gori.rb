@@ -6,7 +6,7 @@
 class Gori < Formula
   desc "TUI web proxy (MITM) for inspecting, intercepting and replaying HTTP traffic"
   homepage "https://github.com/hahwul/gori"
-  version "0.9.3"
+  version "0.9.4"
   license "Apache-2.0"
 
   on_macos do
@@ -16,24 +16,24 @@ class Gori < Formula
     # each image, so no brew dependency is needed. libsqlite3 is not bundled: it
     # resolves to /usr/lib/libsqlite3.dylib, which every macOS ships.
     on_arm do
-      url "https://github.com/hahwul/gori/releases/download/v0.9.3/gori-v0.9.3-osx-arm64.tar.gz"
-      sha256 "2e4603528b9f3a3fc7371056ddf00c5d47f1799c0e1733735d0b5c8bba5dcef2"
+      url "https://github.com/hahwul/gori/releases/download/v0.9.4/gori-v0.9.4-osx-arm64.tar.gz"
+      sha256 "f44b145c5aa2579a4185d2df236f0f2c4cde428829874ca92bea4c14286d5b15"
     end
     on_intel do
-      url "https://github.com/hahwul/gori/releases/download/v0.9.3/gori-v0.9.3-osx-x86_64.tar.gz"
-      sha256 "a4e69742a80be3fbfb080f98a5bfc631b1e951e57e559b231b085642cb13752a"
+      url "https://github.com/hahwul/gori/releases/download/v0.9.4/gori-v0.9.4-osx-x86_64.tar.gz"
+      sha256 "ca48f53447e3ec3bcdbb23c3ed99cb9d784ca4fec4fbbdcd9af2e40e3861021a"
     end
   end
 
   on_linux do
     # Linux release binaries are statically linked (musl), so they are self-contained.
     on_arm do
-      url "https://github.com/hahwul/gori/releases/download/v0.9.3/gori-v0.9.3-linux-arm64"
-      sha256 "4d9eda71366715aa9142fd46b90cb1a7c7589b0506e90f609c3f10c9d45693c2"
+      url "https://github.com/hahwul/gori/releases/download/v0.9.4/gori-v0.9.4-linux-arm64"
+      sha256 "62a5dd9663ea4d65dbc15e3d00584914444f33790f61a26bd53aca95741ae3b9"
     end
     on_intel do
-      url "https://github.com/hahwul/gori/releases/download/v0.9.3/gori-v0.9.3-linux-x86_64"
-      sha256 "cfe4272c81651ce38e6a0afb340cee14fbe7b7418a081a7022a657803d04825c"
+      url "https://github.com/hahwul/gori/releases/download/v0.9.4/gori-v0.9.4-linux-x86_64"
+      sha256 "62c442835e164140657ae7f2f0c30b7f9d045869af449b1597f7f7f520e81c3c"
     end
   end
 

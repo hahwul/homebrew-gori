@@ -6,7 +6,7 @@
 class Gori < Formula
   desc "TUI web proxy (MITM) for inspecting, intercepting and replaying HTTP traffic"
   homepage "https://github.com/hahwul/gori"
-  version "0.9.4"
+  version "0.10.0"
   license "Apache-2.0"
 
   on_macos do
@@ -16,24 +16,24 @@ class Gori < Formula
     # each image, so no brew dependency is needed. libsqlite3 is not bundled: it
     # resolves to /usr/lib/libsqlite3.dylib, which every macOS ships.
     on_arm do
-      url "https://github.com/hahwul/gori/releases/download/v0.9.4/gori-v0.9.4-osx-arm64.tar.gz"
-      sha256 "f44b145c5aa2579a4185d2df236f0f2c4cde428829874ca92bea4c14286d5b15"
+      url "https://github.com/hahwul/gori/releases/download/v0.10.0/gori-v0.10.0-osx-arm64.tar.gz"
+      sha256 "0b76b149cfd0793dc35b53a9461eaf6acc6fa5fd5bc9b45594ed43f7dbe9fdaa"
     end
     on_intel do
-      url "https://github.com/hahwul/gori/releases/download/v0.9.4/gori-v0.9.4-osx-x86_64.tar.gz"
-      sha256 "ca48f53447e3ec3bcdbb23c3ed99cb9d784ca4fec4fbbdcd9af2e40e3861021a"
+      url "https://github.com/hahwul/gori/releases/download/v0.10.0/gori-v0.10.0-osx-x86_64.tar.gz"
+      sha256 "04640f72efab6a55efcc7230f26986d109bee09141f01fad543d3403e3f59657"
     end
   end
 
   on_linux do
     # Linux release binaries are statically linked (musl), so they are self-contained.
     on_arm do
-      url "https://github.com/hahwul/gori/releases/download/v0.9.4/gori-v0.9.4-linux-arm64"
-      sha256 "62a5dd9663ea4d65dbc15e3d00584914444f33790f61a26bd53aca95741ae3b9"
+      url "https://github.com/hahwul/gori/releases/download/v0.10.0/gori-v0.10.0-linux-arm64"
+      sha256 "d209a13bfa703920c6732220e56c379c69592c01f31ff67b78258982f4ebf7f8"
     end
     on_intel do
-      url "https://github.com/hahwul/gori/releases/download/v0.9.4/gori-v0.9.4-linux-x86_64"
-      sha256 "62c442835e164140657ae7f2f0c30b7f9d045869af449b1597f7f7f520e81c3c"
+      url "https://github.com/hahwul/gori/releases/download/v0.10.0/gori-v0.10.0-linux-x86_64"
+      sha256 "31ca1615b55b17d647cfff06a31de1070b88783eab69b3fe57848a998ac49183"
     end
   end
 

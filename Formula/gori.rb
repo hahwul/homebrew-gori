@@ -6,7 +6,7 @@
 class Gori < Formula
   desc "TUI web proxy (MITM) for inspecting, intercepting and replaying HTTP traffic"
   homepage "https://github.com/hahwul/gori"
-  version "0.10.0"
+  version "0.10.1"
   license "Apache-2.0"
 
   on_macos do
@@ -16,24 +16,24 @@ class Gori < Formula
     # each image, so no brew dependency is needed. libsqlite3 is not bundled: it
     # resolves to /usr/lib/libsqlite3.dylib, which every macOS ships.
     on_arm do
-      url "https://github.com/hahwul/gori/releases/download/v0.10.0/gori-v0.10.0-osx-arm64.tar.gz"
-      sha256 "0b76b149cfd0793dc35b53a9461eaf6acc6fa5fd5bc9b45594ed43f7dbe9fdaa"
+      url "https://github.com/hahwul/gori/releases/download/v0.10.1/gori-v0.10.1-osx-arm64.tar.gz"
+      sha256 "af3d8406deff05662b16d8df8059f170c7cffc4fc1754821a4b717584b42736c"
     end
     on_intel do
-      url "https://github.com/hahwul/gori/releases/download/v0.10.0/gori-v0.10.0-osx-x86_64.tar.gz"
-      sha256 "04640f72efab6a55efcc7230f26986d109bee09141f01fad543d3403e3f59657"
+      url "https://github.com/hahwul/gori/releases/download/v0.10.1/gori-v0.10.1-osx-x86_64.tar.gz"
+      sha256 "d6573d421610568a40fda815713bbc2ee8771897e98a7d59be49d21b6362f28a"
     end
   end
 
   on_linux do
     # Linux release binaries are statically linked (musl), so they are self-contained.
     on_arm do
-      url "https://github.com/hahwul/gori/releases/download/v0.10.0/gori-v0.10.0-linux-arm64"
-      sha256 "d209a13bfa703920c6732220e56c379c69592c01f31ff67b78258982f4ebf7f8"
+      url "https://github.com/hahwul/gori/releases/download/v0.10.1/gori-v0.10.1-linux-arm64"
+      sha256 "50096e7fa4f1c2678b790357c208c45149b6fad813205060db5619e2f84134f4"
     end
     on_intel do
-      url "https://github.com/hahwul/gori/releases/download/v0.10.0/gori-v0.10.0-linux-x86_64"
-      sha256 "31ca1615b55b17d647cfff06a31de1070b88783eab69b3fe57848a998ac49183"
+      url "https://github.com/hahwul/gori/releases/download/v0.10.1/gori-v0.10.1-linux-x86_64"
+      sha256 "457c92bc9b95395f67a189a9e8bd492adbd68c1017021fc15a98f389f0bb7cb2"
     end
   end
 
